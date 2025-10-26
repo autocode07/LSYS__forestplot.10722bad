@@ -1,0 +1,17 @@
+-r requirements.txt
+
+# build
+wheel
+
+# test
+coverage
+pytest
+
+# lint
+black
+flake8
+mypy
+isort 
+
+# package in local install
+-e .
